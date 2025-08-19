@@ -1,0 +1,31 @@
+# Ambiente virtual
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Arquivos de desenvolvimento
+.git/
+.gitignore
+README.md
+
+# Arquivos de IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Arquivos temporários
+.DS_Store
+Thumbs.db
+
+# Arquivos de teste
+tests/
+test_*.py
+*_test.py
+

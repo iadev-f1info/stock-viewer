@@ -1,0 +1,29 @@
+version: '3.8'
+
+services:
+  stock-viewer:
+    build: 
+      context: ./stock-api
+      dockerfile: Dockerfile
+    container_name: stock-viewer-app
+    ports:
+      - "5000:5000"
+    environment:
+      - FLASK_ENV=production
+      - PYTHONPATH=/app
+    volumes:
+      # Volume para persistir o banco de dados SQLite
+      - ./data:/app/src/database
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:5000/"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+
+volumes:
+  # Volume nomeado para dados persistentes
+  stock_data:
+    driver: local
+

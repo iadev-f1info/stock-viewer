@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evolução das Ações</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Evolução das Ações Mater Dei e Dasa</h1>
+        <form id="stock-form">
+            <label for="stock-select">Selecione a Ação:</label>
+            <select id="stock-select">
+                <option value="MATD3">Mater Dei (MATD3)</option>
+                <option value="DASA3">Dasa (DASA3)</option>
+            </select>
+            <button type="submit">Mostrar Evolução</button>
+        </form>
+        <div id="chart-container">
+            <canvas id="stock-chart"></canvas>
+        </div>
+        <div id="stock-data">
+            <h2>Dados da Ação:</h2>
+            <pre id="raw-data"></pre>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
